@@ -1,0 +1,19 @@
+# Never served (2026-12-18). Repo internals, config and server source.
+.git
+.git/
+.gitignore
+.gitattributes
+.assetsignore
+wrangler.jsonc
+functions/
+*.py
+*.ps1
+*.sh
+*.bat
+*.log
+*.toml
+*.lock
+*.ipynb
+.wrangler
+.wrangler/
+.gitignore
